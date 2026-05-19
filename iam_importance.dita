@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA Concept//EN" "concept.dtd">
+<concept id="iam_importance">
+    <title>IAM Importance</title>
+    <shortdesc></shortdesc>
+    <conbody>
+        <ul id="ul_l5y_xzy_djc">
+            <li>Weak, stolen, or default passwords are a major cause of data breaches, making
+                identity protection the weakest link in cybersecurity.</li>
+            <li>Attackers commonly use phishing to steal credentials, then escalate access to
+                install malware, create backdoors, or steal sensitive data.</li>
+            <li>IAM reduces this risk by enforcing controlled, auditable, and least-privilege access
+                to resources.</li>
+        </ul>
+    </conbody>
+</concept>

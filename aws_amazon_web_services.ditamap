@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE map PUBLIC "-//OASIS//DTD DITA Map//EN" "map.dtd">
+<map>
+    <title>AWS (Amazon Web Services)</title>
+    <keydef keys="Global">
+        <topicmeta>
+            <keywords>
+                <keyword>The AWS Global Infrastructure</keyword>
+            </keywords>
+        </topicmeta>
+    </keydef>
+    <keydef keys="instance">
+        <topicmeta>
+            <keywords>
+                <keyword>Amazon EC2 Instance</keyword>
+            </keywords>
+        </topicmeta>
+    </keydef>
+    <keydef keys="Service">
+        <topicmeta>
+            <keywords>
+                <keyword>Elastic Load Balancing</keyword>
+            </keywords>
+        </topicmeta>
+    </keydef>
+    <keydef keys="title">
+        <topicmeta>
+            <keywords>
+                <keyword>Amazon web services</keyword>
+            </keywords>
+        </topicmeta>
+    </keydef>
+    <topicref href="introduction_to_amazon_web_services_0.dita"/>
+    <topicref href="the_aws_global_infrastructure.dita"/>
+    <topicref href="core_aws_services.dita"/>
+    <topicref href="what_is_amaxon_ec2.dita"/>
+    <topicref href="features_of_amazon_ec2.dita"/>
+    <topicref href="what_is_amazon_cloudwatch.dita"/>
+    <topicref href="what_is_elastic_load_balancing.dita"/>
+    <topicref href="iam_importance.dita"/>
+    <topicref href="aws_identity_and_access_management.dita"/>
+    <topicref href="core_components_of_aws_iam.dita"/>
+</map>

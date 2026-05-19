@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA Concept//EN" "concept.dtd">
+<concept id="introduction_to_amazon_web_services_0">
+    <title>Introduction to Amazon Web Services</title>
+    <shortdesc></shortdesc>
+    <prolog>
+        <metadata>
+            <keywords>
+                <indexterm>Amazon Web Services</indexterm>
+            </keywords>
+        </metadata>
+    </prolog>
+    <conbody>
+        <p dir="ltr"><ph keyref="title"/> (AWS) is the world’s most comprehensive and broadly
+            adopted cloud platform. Started in 2006, it allows individuals, companies, and
+            governments to access technology services such as computing power, storage, and
+            databases on an on-demand basis.</p>
+        <p dir="ltr">Instead of buying, owning, and maintaining physical data centers and servers,
+            you can access technology services from <xref href="http://www.amazon.com" format="com"
+                scope="external">AWS</xref> and pay only for what you use. This is akin to flipping
+            a light switch: you pay for the electricity (compute power) when you need it, and turn
+            it off when you don't.</p>
+        <p>
+            <note id="note_b32_nhq_hjc">AWS Web Services is a largest and global Web Service in the
+                world.</note>
+        </p>
+        <p/>
+        <p>
+            <image placement="break" href="images/aws%20services_short.jpg" id="image_f3w_f3h_2jc"/>
+        </p>
+    </conbody>
+</concept>

@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA Concept//EN" "concept.dtd">
+<concept id="core_components_of_aws_iam">
+    <title>Core Components of AWS IAM</title>
+    <shortdesc>IAM is built on several core components that represent "who" can access your
+        account.</shortdesc>
+    <conbody>
+        <ol id="ol_hlp_y1z_djc">
+            <li><b>IAM Users</b><p>IAM Users represent individual people or applications requiring
+                    long-term access to AWS.<ul id="ul_r5z_rbz_djc">
+                        <li>Have permanent credentials (passwords and access keys)</li>
+                        <li>Used for console, CLI, or API access</li>
+                        <li>Best managed through groups, not individually</li>
+                    </ul></p></li>
+            <li><b> IAM Groups</b><p>IAM Groups are collections of users that simplify permission
+                    management.</p><ul id="ul_qp2_2dz_djc">
+                    <li>Permissions are assigned once at the group level</li>
+                    <li>Users inherit permissions automatically</li>
+                    <li>Reduces administrative errors and improves scalability</li>
+                </ul></li>
+            <li><b>IAM Roles</b><p>IAM Roles provide temporary permissions to trusted entities
+                    without using long-term credentials.</p><ul id="ul_o3l_b2z_djc">
+                    <li>No passwords or access keys</li>
+                        <li>Permissions are assigned once at the group level</li>
+                        <li>Uses temporary, auto-rotated credentials</li>
+                        <li>Ideal for AWS services and cross-account access</li>
+                        <li>Most secure method for application permissions</li>
+                </ul></li>
+            <li/>
+            
+        </ol>
+        <p>
+            <table frame="all" rowsep="1" colsep="1" id="table_k4j_ldz_djc">
+                <tgroup cols="4">
+                    <colspec colnum="1" colname="col1"/>
+                    <colspec colnum="2" colname="col2"/>
+                    <colspec colnum="3" colname="col3"/>
+                    <colspec colnum="4" colname="col4"/>
+                    <thead>
+                        <row>
+                            <entry><b><b>Feature</b></b></entry>
+                            <entry><b><b>IAM User</b></b></entry>
+                            <entry><b><b>IAM Group</b></b></entry>
+                            <entry><b><b>IAM Role</b></b></entry>
+                        </row>
+                    </thead>
+                    <tbody>
+                        <row>
+                            <entry><b><b>Purpose</b></b></entry>
+                            <entry>Represents a specific person or application with long-term
+                                credentials.</entry>
+                            <entry>A logical container to simplify permission management across
+                                users.</entry>
+                            <entry>A temporary identity assumed by trusted entities for specific
+                                tasks.</entry>
+                        </row>
+                        <row>
+                            <entry><b><b>Credentials</b></b></entry>
+                            <entry>Permanent (password, access keys).</entry>
+                            <entry>None; not an identity.</entry>
+                            <entry>Temporary, automatically rotated credentials.</entry>
+                        </row>
+                        <row>
+                            <entry><b><b>Use for Humans</b></b></entry>
+                            <entry>Rarely used for direct access; reserved for administrative or
+                                break-glass scenarios.</entry>
+                            <entry>Assign common permissions (e.g., Developers, Auditors).</entry>
+                            <entry>Grant short-term, elevated, or cross-account access.</entry>
+                        </row>
+                        <row>
+                            <entry><b><b>Use for Services</b></b></entry>
+                            <entry>Not recommended due to long-term key risks.</entry>
+                            <entry>Not applicable.</entry>
+                            <entry>Best practice for service-to-service access (e.g., EC2 →
+                                S3).</entry>
+                        </row>
+                    </tbody>
+                </tgroup>
+            </table>
+        </p>
+        <p/>
+        
+            
+            </conbody>
+</concept>

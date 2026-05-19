@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA Concept//EN" "concept.dtd">
+<concept id="features_of_amazon_ec2">
+    <title>Features of Amazon EC2</title>
+    <shortdesc>Amazon EC2 provides the following high-level features:</shortdesc>
+    <prolog>
+        <metadata>
+            <keywords>
+                <indexterm>Amazon EC2 Features</indexterm>
+            </keywords>
+        </metadata>
+    </prolog>
+    <conbody>
+        <ul id="ul_fs2_qjl_djc">
+            <li><b>Instances</b><p>Virtual servers.</p><p><b>Amazon Machine Images
+                    (AMIs)</b></p><p>Preconfigured templates for your instances that package the
+                    components you need for your server (including the operating system and
+                    additional software).</p></li>
+            <li><b>Instance types</b><p>Various configurations of CPU, memory, storage, networking
+                    capacity, and graphics hardware for your instances.</p></li>
+            <li><b>Amazon EBS volumes</b><p>Persistent storage volumes for your data using Amazon
+                    Elastic Block Store (Amazon EBS).</p></li>
+            <li><b>Security groups</b><p>A virtual firewall that allows you to specify the
+                    protocols, ports, and source IP ranges that can reach your instances, and the
+                    destination IP ranges to which your instances can connect.</p></li>
+        </ul>
+    </conbody>
+</concept>

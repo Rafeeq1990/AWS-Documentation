@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA Concept//EN" "concept.dtd">
+<concept id="what_is_amazon_cloudwatch">
+    <title>What is Amazon CloudWatch?</title>
+    <shortdesc></shortdesc>
+    <conbody>
+        <p>Amazon Cloud Watch monitors your Amazon Web Services (AWS) resources and the applications
+            you run on AWS in real time, and offers many tools to give you system-wide observability
+            of your application performance, operational health, and resource utilization.</p>
+        <p/>
+        <p><b>Operational visibility with metrics, alarms, and dashboards</b></p>
+        <p><xref
+                href="https://docs.aws.amazon.com/AmazonCloudWatch/latest/monitoring/working_with_metrics.html"
+                format="html" scope="external">Metrics</xref> collect and track key performance data
+            at user-defined intervals. <xref
+                href="https://docs.aws.amazon.com/AmazonCloudWatch/latest/monitoring/aws-services-cloudwatch-metrics.html"
+                format="html" scope="external">Many AWS services</xref> automatically report metrics
+            into CloudWatch, and you can also <xref
+                href="https://docs.aws.amazon.com/AmazonCloudWatch/latest/monitoring/publishingMetrics.html"
+                format="html" scope="external">publish custom metrics</xref> in CloudWatch from your
+            applications.</p>
+        <p><xref
+                href="https://docs.aws.amazon.com/AmazonCloudWatch/latest/monitoring/CloudWatch_Dashboards.html"
+                format="html" scope="external">Dashboards</xref> offer a unified view of your
+            resources and applications with visualizations of your metrics and logs in a single
+            location. You can also <xref
+                href="https://docs.aws.amazon.com/AmazonCloudWatch/latest/monitoring/cloudwatch-dashboard-sharing.html"
+                format="html" scope="external">share dashboards</xref> across accounts and Regions
+            for enhanced operational awareness. CloudWatch provides <xref
+                href="https://docs.aws.amazon.com/AmazonCloudWatch/latest/monitoring/GettingStarted.html"
+                format="html" scope="external">curated automatic dashboards</xref> for many AWS
+            services, so that you don't have to build them yourself.</p>
+        <p>You can set up <xref
+                href="https://docs.aws.amazon.com/AmazonCloudWatch/latest/monitoring/CloudWatch_Alarms.html"
+                format="html" scope="external">alarms</xref> that continuously monitor CloudWatch
+            metrics against user-defined thresholds. They can automatically alert you to breaches of
+            the thresholds, and can also automatically respond to changes in your resources'
+            behavior by <xref
+                href="https://docs.aws.amazon.com/AmazonCloudWatch/latest/monitoring/Acting_Alarm_Changes.html"
+                format="html" scope="external">triggering automated actions</xref>.</p>
+        <p/>
+        <p><b>Infrastructure monitoring</b></p>
+        <p>Many AWS services automatically send basic metrics to CloudWatch for free. <xref
+                href="https://docs.aws.amazon.com/AmazonCloudWatch/latest/monitoring/aws-services-cloudwatch-metrics.html"
+                format="html" scope="external">Services that send metrics are listed here</xref>.
+            Additionally, CloudWatch provides additional monitoring capabilities for several key
+            pieces of AWS infrastructure:</p>
+        <ul id="ul_s35_yml_djc">
+            <li>
+                <p><xref
+                        href="https://docs.aws.amazon.com/AmazonCloudWatch/latest/monitoring/Database-Insights.html"
+                        format="html" scope="external">Database Insights</xref> allows you to
+                    monitor database performance metrics in real time, analyze SQL query
+                    performance, and troubleshoot database load issues for AWS database
+                    services.</p>
+            </li>
+            <li>
+                <p><xref
+                        href="https://docs.aws.amazon.com/AmazonCloudWatch/latest/monitoring/Lambda-Insights.html"
+                        format="html" scope="external">Lambda Insights</xref> provides system-level
+                    metrics for Lambda functions, including memory and CPU utilization tracking, and
+                    cold start detection and analysis.</p>
+            </li>
+            <li>
+                <p><xref
+                        href="https://docs.aws.amazon.com/AmazonCloudWatch/latest/monitoring/ContainerInsights.html"
+                        format="html" scope="external">Container Insights</xref> allows you to
+                    collect and analyze metrics from containerized applications, on Amazon ECS
+                    clusters, Amazon EKS clusters, and self-managed Kubernetes clusters on Amazon
+                    EC2.</p>
+            </li>
+        </ul>
+    </conbody>
+</concept>

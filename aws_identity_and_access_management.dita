@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA Concept//EN" "concept.dtd">
+<concept id="aws_identity_and_access_management">
+    <title>AWS: Identity and Access Management </title>
+    <shortdesc></shortdesc>
+    <prolog>
+        <metadata>
+            <keywords>
+                <indexterm><keyword>IAM, AWS Identity and Access Management</keyword></indexterm>
+            </keywords>
+        </metadata>
+    </prolog>
+    <conbody>
+        <p>Identity and Access Management (IAM) ensures secure control over who can access cloud
+            resources and what actions they are allowed to perform.</p>
+        <p/>
+        <ul id="ul_k5f_2yy_djc">
+            <li>Protects systems from unauthorized access and credential misuse.</li>
+            <li>Controls user identities, roles, and permissions centrally</li>
+            <li>Follows the principle of least privilege for stronger security</li>
+            <li>Reduces risks from weak, stolen, or shared passwords</li>
+            <li>Essential for secure and scalable cloud environments</li>
+        </ul>
+    </conbody>
+</concept>
